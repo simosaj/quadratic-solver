@@ -1,3 +1,6 @@
 .venv/
 __pycache__/
 .pytest_cache/
+guide-td1-git.md
+guide-td2-github.md
+guide-td3-tdd.md
