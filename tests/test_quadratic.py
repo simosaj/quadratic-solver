@@ -5,3 +5,6 @@ def test_environment():
 
 def test_solve():
     assert solve(1,-3,2)== pytest.approx((1,2))
+
+def test_seul():
+    assert len(solve(1,-4,4)) == 1
