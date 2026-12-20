@@ -8,3 +8,7 @@ def test_solve():
 
 def test_seul():
     assert len(solve(1,-4,4)) == 1
+
+def test_vide():
+    assert len(solve(1,1,1)) == 0
+    
